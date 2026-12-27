@@ -1,0 +1,320 @@
+
+.tracking-page {
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.tracking-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 40px;
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(20, 40, 70, 0.05);
+}
+
+.tracking-eyebrow {
+  color: #3268a8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.tracking-card h1 {
+  color: #172b45;
+  margin-bottom: 10px;
+}
+
+.tracking-description {
+  color: #687386;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.tracking-card label {
+  display: block;
+  margin: 18px 0 7px;
+  font-weight: 600;
+}
+
+.tracking-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce2eb;
+  border-radius: 7px;
+  background: white;
+  color: #222;
+  box-sizing: border-box;
+  font-size: 15px;
+}
+
+.tracking-card input:focus {
+  outline: none;
+  border-color: #3268a8;
+}
+
+.tracking-card button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #173e6b;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tracking-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tracking-error {
+  margin-top: 16px;
+  padding: 12px;
+  background: #fff0ef;
+  color: #ad3933;
+  border-radius: 7px;
+}
+
+.tracking-result {
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid #e8ebf0;
+}
+
+.tracking-success-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e7f6ec;
+  color: #238447;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.tracking-order-number {
+  color: #3268a8;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.tracking-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.tracking-info > div {
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px solid #edf0f4;
+  border-radius: 8px;
+}
+
+.tracking-info span,
+.tracking-info strong {
+  display: block;
+}
+
+.tracking-info span {
+  color: #687386;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.tracking-info strong {
+  color: #24364b;
+  overflow-wrap: anywhere;
+}
+
+.tracking-capitalize {
+  text-transform: capitalize;
+}
+
+.tracking-product {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf0f4;
+}
+
+@media (max-width: 600px) {
+  .tracking-card {
+    padding: 25px 18px;
+  }
+
+  .tracking-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.tracking-timeline {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 30px 0;
+  position: relative;
+}
+
+.tracking-stage {
+  flex: 1;
+  text-align: center;
+  position: relative;
+  color: #9aa4b2;
+  font-size: 12px;
+}
+
+.tracking-stage-circle {
+  width: 34px;
+  height: 34px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: #e9edf2;
+  color: #788494;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+}
+
+.tracking-stage.completed {
+  color: #24723b;
+  font-weight: 600;
+}
+
+.tracking-stage.completed .tracking-stage-circle {
+  background: #e5f5e9;
+  color: #24723b;
+}
+
+.tracking-cancelled {
+  margin: 25px 0;
+  padding: 18px;
+  border-radius: 9px;
+  background: #fff0ef;
+  color: #a52e2e;
+}
+
+.tracking-cancelled p {
+  margin-bottom: 0;
+  font-size: 13px;
+}
+
+@media (max-width: 500px) {
+  .tracking-timeline {
+    gap: 2px;
+  }
+
+  .tracking-stage {
+    font-size: 10px;
+  }
+
+  .tracking-stage-circle {
+    width: 28px;
+    height: 28px;
+  }
+}
+/* CUSTOMER SHIPPING INFORMATION */
+
+.customer-shipping {
+  margin: 25px 0;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.customer-shipping h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.customer-shipping-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.customer-shipping-grid span {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.customer-shipping-grid strong {
+  color: #1e293b;
+  overflow-wrap: anywhere;
+}
+
+.shipment-track-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #1e4678;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+.shipment-track-button:hover {
+  background: #16365e;
+}
+
+@media (max-width: 600px) {
+  .customer-shipping-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tracking-price-breakdown {
+  margin: 20px 0 28px;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.tracking-price-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  color: #475569;
+}
+
+.tracking-price-row strong {
+  color: #1e293b;
+}
+
+.tracking-price-total {
+  margin-top: 8px;
+  padding-top: 18px;
+  border-top: 1px solid #cbd5e1;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e4678;
+}
+
+.tracking-price-total strong {
+  color: #1e4678;
+}
